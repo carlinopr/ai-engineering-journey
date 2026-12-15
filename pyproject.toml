@@ -1,0 +1,13 @@
+[project]
+name = "ai-engineering-journey"
+version = "0.1.0"
+description = "Learning path from C# developer to AI engineer"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "jupyterlab",
+    "ipykernel",
+]
